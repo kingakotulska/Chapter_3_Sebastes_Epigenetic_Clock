@@ -1,11 +1,11 @@
 library(methylKit); library(dplyr);library(tidyr); library(ggplot2)
 
 species <- c("BOCA", "YEYE", "REBS")
-ann_dir <- "/project/ctb-grego/kinga/methylation_rockfish/gene_investigation_chap_3/cpg_islands/identifying_features/with_TEs/"
+ann_dir <- "/project/ctb-grego/kinga/methylation_rockfish/gene_investigation_chap_3/git_hub_repository/Finding_features/outdir/"
 sig_dir <- "/project/ctb-grego/kinga/methylation_rockfish/R_analysis/GLM/honeycomb_filtering/individual_species/output/"
 rebs_sig <- "/project/ctb-grego/kinga/methylation_rockfish/R_analysis/GLM/REBS_clock/REBS/honeycomb_fin_clip/output/Merged_sig_sites.rds"
 Tot <- 0.12
-species <- c("YEYE")
+species <- c("YEYE", "BOCA", "REBS")
 for (sp in species) {
   s <- read.table(paste0(ann_dir, sp, "_cpg_feature_annotation.tsv"), sep = "\t",
                   col.names = c("id", "features"), stringsAsFactors = FALSE)
